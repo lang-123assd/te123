@@ -1,0 +1,8 @@
+{
+  "name": "중학교 정보 데이터 실습",
+  "description": "2022 개정 교육과정 중학교 정보 2단원 '데이터와 정보' 실습용 웹 애플리케이션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
